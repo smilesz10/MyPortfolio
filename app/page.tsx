@@ -86,7 +86,7 @@ export default function Portfolio() {
             <div className="absolute -inset-4 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-all duration-500"></div>
             <div className="relative w-full aspect-square bg-surface-container-lowest rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/20">
               <img 
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" 
+                src="12.jpeg" 
                 alt="Otika Noah Junior"
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" 
               />
@@ -297,7 +297,7 @@ export default function Portfolio() {
                   <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="flex-1 bg-white text-primary p-4 rounded-2xl text-center font-bold hover:bg-primary-fixed transition-colors">
                     LinkedIn
                   </a>
-                  <a href="https://github.com" target="_blank" rel="noreferrer" className="flex-1 bg-white/20 border border-white/20 p-4 rounded-2xl text-center font-bold hover:bg-white/30 transition-colors">
+                  <a href="https://github.com/smilesz10" target="https://github.com/smilesz10" rel="noreferrer" className="flex-1 bg-white/20 border border-white/20 p-4 rounded-2xl text-center font-bold hover:bg-white/30 transition-colors">
                     GitHub
                   </a>
                 </div>
@@ -311,7 +311,7 @@ export default function Portfolio() {
       <footer className="w-full py-12 border-t border-outline-variant/30 mt-stack-xl">
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-sm text-on-surface-variant">
           <div className="font-display font-bold text-on-surface text-lg">Otika Noah Junior</div>
-          <p>© 2026 Otika Noah Junior. Built with Next.js & Tailwind CSS.</p>
+          <p>© 2026 Otika Noah Junior. Software Engineer</p>
         </div>
       </footer>
     </div>
